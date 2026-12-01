@@ -105,7 +105,6 @@
     if (!data) return;
     var slug = decodeURIComponent(location.hash.replace('#', ''));
     $('help').hidden = !data.contact;
-    $('help').textContent = (root.lang === 'tl' ? 'Kailangan ng tulong? Makipag-ugnayan kay: ' : 'Need help? Contact: ') + (data.contact || '');
     if (!slug) {
       var list = $('list'); list.textContent = '';
       data.apps.forEach(function (a) {
