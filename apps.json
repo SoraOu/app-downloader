@@ -2,22 +2,13 @@
   "contact": "YOUR NAME, 09XX XXX XXXX",
   "apps": [
     {
-      "slug": "waterworks",
-      "name": "Mogpog Waterworks",
-      "description_en": "Meter reading app for waterworks staff.",
-      "description_tl": "App para sa pagbasa ng metro ng waterworks.",
-      "version": "1.0.0",
-      "updated": "2026-12-01",
-      "apk": "https://github.com/YOUR-USERNAME/YOUR-REPO/releases/download/waterworks/waterworks.apk"
-    },
-    {
       "slug": "nina",
       "name": "NINA Field Tool",
       "description_en": "Nutrition assessment app for field teams.",
       "description_tl": "App para sa nutrition assessment ng field teams.",
       "version": "1.0.0",
       "updated": "2026-12-01",
-      "apk": "https://github.com/YOUR-USERNAME/YOUR-REPO/releases/download/nina/nina.apk"
+      "apk": "https://github.com/YOUR-USERNAME/YOUR-REPO/releases/download/nina/NINA_Mobile_App.apk"
     }
   ]
 }
